@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./avatar.jpg" width="150" alt="Chayton" />
+<img src="./avatar.jpg" width="420" alt="Chayton" />
 
 # Chayton
 
